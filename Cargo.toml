@@ -1,0 +1,18 @@
+[package]
+name = "rusty-neurons"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "A tiny, zero-dependency neural network library with manual backprop and autograd"
+license = "Apache-2.0"
+repository = "https://github.com/Red1-Rahman/rusty-neurons"
+readme = "README.md"
+keywords = ["neural-network", "machine-learning", "deep-learning", "backprop", "autograd"]
+categories = ["artificial-intelligence", "science", "algorithms"]
+
+[dependencies]
+# intentionally empty
+
+[profile.release]
+opt-level = 3
+lto = true
